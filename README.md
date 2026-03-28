@@ -12,7 +12,7 @@ Financial statements analysis &amp; 5y forecast model for Hims &amp; Hers Health
 > **Autor:** Juan Carlos Salas Rojas  
 > **Fecha del análisis histórico:** 14 de Mayo de 2025  
 > **Fecha del forecast:** 18 de Mayo de 2025  
-> **Institución:** (Nombre de la universidad)
+> **Institución:** Universidad de Manizales
 
 ---
 
@@ -384,7 +384,7 @@ Este trabajo evidencia competencias aplicadas en las siguientes áreas:
 ## 11. Autor
 
 **Juan Carlos Salas Rojas**  
-Estudiante de (Nombre de la carrera) — (Nombre de la universidad)  
+Estudiante de Finanzas y Negocios Internacionales, de la Universidad de Manizales 
 Bogotá, Colombia · 2025
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/(tu-perfil))
